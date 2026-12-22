@@ -8,11 +8,10 @@ History, geography, government, states, culture, economy, landmarks and key fact
 
 `website-overview.pptx` is a short slide overview of the site. An independent project, not a government website.
 
-<!-- live-links -->
-**Live:** [gitguy268.github.io/usa-website](https://gitguy268.github.io/usa-website/) · [usa-website-pied.vercel.app](https://usa-website-pied.vercel.app)
-<!-- /live-links -->
+![The top of the page, with a short list of key facts](docs/screenshot.jpg)
 
-<!-- run-steps:start -->
+**Live:** [gitguy268.github.io/usa-website](https://gitguy268.github.io/usa-website/) · [usa-website-pied.vercel.app](https://usa-website-pied.vercel.app)
+
 ## Run it locally, step by step
 
 1. **Get the code:**
@@ -23,7 +22,6 @@ History, geography, government, states, culture, economy, landmarks and key fact
    ```
 
 2. **Open `index.html`** by double-clicking it. There is nothing to install or build.
-<!-- run-steps:end -->
 
 ## Licence
 
